@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+build/
+dist/
+
+# Windows shortcut (local paths)
+*.lnk
+
+# Local debug images
+tb_*.png
+taskbar_*.png
+exe_icon_check.png
+proc_icon_*.png
+wm_icon_*.png
+lasticon_zoom.png
+
+# Built binaries
+*.exe
