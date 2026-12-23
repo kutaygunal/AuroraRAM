@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['C:\\Users\\kutay\\Desktop\\Aurora RAM\\main.py'],
+    ['C:\\Users\\kutay\\Desktop\\Projects\\Aurora RAM\\main.py'],
     pathex=[],
     binaries=[],
-    datas=[('C:\\Users\\kutay\\Desktop\\Aurora RAM\\app.ico', '.'), ('C:\\Users\\kutay\\Desktop\\Aurora RAM\\app_icon_256.png', '.')],
+    datas=[('C:\\Users\\kutay\\Desktop\\Projects\\Aurora RAM\\app.ico', '.'), ('C:\\Users\\kutay\\Desktop\\Projects\\Aurora RAM\\app_icon_256.png', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -35,5 +35,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['C:\\Users\\kutay\\Desktop\\Aurora RAM\\app.ico'],
+    icon=['C:\\Users\\kutay\\Desktop\\Projects\\Aurora RAM\\app.ico'],
 )
